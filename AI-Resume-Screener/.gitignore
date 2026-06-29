@@ -1,0 +1,20 @@
+# Trained model files (large binaries)
+*.pkl
+
+# Large dataset files
+dataset/*.csv
+dataset/*.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/

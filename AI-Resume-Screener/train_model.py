@@ -75,7 +75,7 @@ def main():
 
     # 5. Train
     print("[INFO] Training Logistic Regression model ...")
-    model = LogisticRegression(max_iter=1000, C=5, solver="lbfgs", multi_class="auto")
+    model = LogisticRegression(max_iter=1000, C=5, solver="lbfgs")
     model.fit(X_train_tfidf, y_train)
 
     # 6. Evaluate
@@ -87,8 +87,8 @@ def main():
     # 7. Save artefacts
     joblib.dump(model, MODEL_PATH)
     joblib.dump(vectorizer, VECTORIZER_PATH)
-    print(f"[INFO] Saved model → {MODEL_PATH}")
-    print(f"[INFO] Saved vectorizer → {VECTORIZER_PATH}")
+    print(f"[INFO] Saved model -> {MODEL_PATH}")
+    print(f"[INFO] Saved vectorizer -> {VECTORIZER_PATH}")
 
 
 if __name__ == "__main__":
